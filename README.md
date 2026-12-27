@@ -4,10 +4,10 @@ I'm a backend and QA engineer from Cairo. I build the backend, then I go looking
 <picture>
   <source media="(max-width: 543px)" srcset="chart/phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="chart/dark.svg">
-  <img src="chart/light.svg" width="846" alt="1,035 small squares stacked over time, one for each issue I filed on Sanatry between August 2025 and December 2026: 839 resolved, 144 still open, 52 closed without a change. A pixel snail sits on the oldest open one.">
+  <img src="chart/light.svg" width="846" alt="1,035 small squares stacked over time, one for each issue I filed on Sanatry between August 2025 and December 2026: 839 resolved, 144 still open, 52 closed without a change. A pixel snail lives on the oldest open one and goes for walks.">
 </picture>
 
-<sub>One square for each of the 1,035 issues I filed on Sanatry between August 2025 and December 2026. The snail is on the oldest one that was still open when I drew this.</sub>
+<sub>One square for each of the 1,035 issues I filed on Sanatry between August 2025 and December 2026. The snail lives on the oldest one that was still open when I drew this.</sub>
 <!-- chart:end -->
 
 I like the parts of a backend where mistakes are expensive: money that doesn't add up, one customer seeing another's data, two people taking the last seat, [a job that dies halfway](https://github.com/abdullah72005/open_arabic_clipper).
