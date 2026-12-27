@@ -1,18 +1,21 @@
-# 💫 About Me:
-- Backend developer (Python, Django)  
-- Building REST APIs and backend systems  
-- Experience with PostgreSQL, authentication, and multi-tenant design  
-- Using Docker and CI/CD in development workflows  
-- Interested in system design and scalability  
-- Reach me: **abdullahhesham005@gmail.com**  
-- Resume: https://abdullahsresume.tiiny.site  
-- ⚡ Built Ultimate Toolbox
+I'm a backend and QA engineer from Cairo. I build the backend, then I go looking for what's wrong with it. Most of that has been on [Sanatry](https://app.sanatry.com), which runs attendance, scheduling and payments for education centers in Egypt.
 
+<!-- chart:start -->
+<picture>
+  <source media="(max-width: 543px)" srcset="chart/phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="chart/dark.svg">
+  <img src="chart/light.svg" width="846" alt="1,035 small squares stacked over time, one for each issue I filed on Sanatry between August 2025 and December 2026: 839 resolved, 144 still open, 52 closed without a change. A pixel snail sits on the oldest open one.">
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdullah72005) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdullahhesham005@gmail.com) 
+<sub>One square for each of the 1,035 issues I filed on Sanatry between August 2025 and December 2026. The snail is on the oldest one that was still open when I drew this.</sub>
+<!-- chart:end -->
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+I like the parts of a backend where mistakes are expensive: money that doesn't add up, one customer seeing another's data, two people taking the last seat, [a job that dies halfway](https://github.com/abdullah72005/open_arabic_clipper).
 
+I write a lot of code with agents. In [my workflow](https://github.com/abdullah72005/abdullah-workflows), the agent that wrote the code never gets to approve it.
 
+Mostly Python: Django, FastAPI, Celery, PostgreSQL, Redis. Tests in pytest, Newman and Playwright. Docker, GitHub Actions and AWS to ship it.
+
+Computer science, Helwan University, class of 2027. If you have backend or QA work, full-time or otherwise, [email me](mailto:abdullahhesham005@gmail.com). I'm also on [LinkedIn](https://www.linkedin.com/in/abdullah72005/), and there's a [portfolio](https://abdullahhesham.vercel.app) and a [resume](resume.pdf).
+
+<!-- we live, we love, we lie -->
