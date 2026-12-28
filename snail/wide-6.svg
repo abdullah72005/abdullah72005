@@ -3,10 +3,10 @@
 .line{fill:#8b949e;fill-opacity:.4}.trail,.o{fill:#c9791f}.x{fill:#8a5212}.b{fill:#a8926d}
 .snail{transform:translateX(710px)}.step{visibility:hidden}
 @media (prefers-reduced-motion:no-preference){
-.snail{animation:walk 36s steps(177) 2s backwards}
-.trail{animation:grow 36s steps(177) 2s backwards}
-.stand{animation:off 0.36s step-end 2s 100}
-.step{animation:on 0.36s step-end 2s 100}
+.snail{animation:walk 18s steps(177) 0.5s backwards}
+.trail{animation:grow 18s steps(177) 0.5s backwards}
+.stand{animation:off 0.36s step-end 0.5s 50}
+.step{animation:on 0.36s step-end 0.5s 50}
 }
 @keyframes walk{from{transform:translateX(0)}}
 @keyframes grow{from{transform:scaleX(0)}}
