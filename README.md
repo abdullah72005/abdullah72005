@@ -19,3 +19,5 @@ Mostly Python: Django, FastAPI, Celery, PostgreSQL, Redis. Tests in pytest, Newm
 Computer science, Helwan University, class of 2027. If you have backend or QA work, full-time or otherwise, [email me](mailto:abdullahhesham005@gmail.com). I'm also on [LinkedIn](https://www.linkedin.com/in/abdullah72005/), and there's a [portfolio](https://abdullahhesham.vercel.app) and a [resume](resume.pdf).
 
 <!-- we live, we love, we lie -->
+
+<picture><source media="(max-width: 543px)" srcset="snail/phone-0.svg"><img alt="" src="snail/wide-0.svg"></picture>
